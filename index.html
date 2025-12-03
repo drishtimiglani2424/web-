@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head><title>FORM ACTIVITY 3</title></head>
+<body><h1>Event Registration Form</h1>
+<style>
+  form {
+    font-size: 20px;
+  }
+
+  input {
+    font-size: 18px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+</style>
+    <h3>please fill out the below form to register for the event </h3>  
+<form>
+    <fieldset>
+        <legend>Personal Information</legend>
+<label for="first"><H3>FULL NAME:</H3></label>
+<input type="text"placeholder="ENTER FULL NAME"id="FULL NAME:" required maxlength="5">
+<label for="first"><H3>Email Address:</H3></label>
+<input type="text"placeholder="Enter Your Email Address"id="EMAIL:" required maxlength="8">
+<label for="first"><H3>Phone Number:</H3></label>
+<input type="text"placeholder="Enter Your Phone number"id="PASSSWORD:" required maxlength="8">
+<label for="first"><H3>Date of Birth</H3></label>
+<input type="date"min="YYYY-MM-DD" and max="YYYY-MM-DD">
+</fieldset>
+<fieldset>
+        <legend>Address Information</legend>
+<label for="first"><H3>Street Address:</H3></label>
+<input type="text"placeholder="123 Main st"id="Street Address:" required maxlength="5">
+<label for="first"><H3>City:</H3></label>
+<input type="text"placeholder="city"id="city:" required maxlength="8">
+<label for="first"><H3>State/Province:</H3></label>
+<input type="text"placeholder="State/Province:"id="State/Province:" required maxlength="8">
+<label for="first"><H3>ZIP/postal Code</H3></label>
+<input type="text"placeholder="ZIP"id="ZIP/postal Code:" required maxlength="8">
+<label for="course"><h3>COUNTRY:</h3></label>
+        <select id="COUNTRY" name="COUNTRY" required>
+            <option value="">--Choose--</option>
+            <option value="INDIA">INDIA</option>
+            <option value="USA">USA</option>
+            <option value="FRANCE">FRANCE</option>
+            <option value="GERMANY">GERMANY</option>
+        </select>
+</fieldset>
+<fieldset>
+        <legend>Event Preferences</legend>
+        <P>Select the sessions you would like to attend:</P>
+<FORM><input type="checkbox" id=" Keynote Address">
+<label for=" Keynote Address"> Keynote Address</label>
+<br>
+<input type="checkbox" id="Workshop:Advanced Techniques">
+<label for="Workshop:Advanced Techniques">Workshop:Advanced Techniques</label>
+<br>
+<input type="checkbox" id="networking Event">
+<label for="networking Event">networking Event</label>
+<br>
+<input type="checkbox" id="Pannel Discussion:Industry Trends">
+<label for="Pannel Discussion:Industry Trends">Pannel Discussion:Industry Trends</label>
+<h3>Dietary Restrictions:</h3>
+<textarea>Please mention any dietary restrictions</textarea>
+</fieldset>
+<fieldset>
+        <legend>Emergency Contact Information</legend>
+<label for="first"><H3>Emergency Contact Name:</H3></label>
+<input type="text"placeholder="jane Doe"id="Emergency Contact Name:" required maxlength="5">
+<label for="first"><H3>Emergency Contact Phone Number:</H3></label>
+<input type="text"placeholder="(123)456-7890"id="Emergency Contact Phone Number:" required maxlength="8">
+</fieldset>
+<fieldset>
+        <legend>Payment Information</legend>
+        <label for="course"><h3>Select Payment Method:</h3></label>
+        <select id="Select Payment Method:" name="Select Payment Method:" required>
+            <option value="">--Choose--</option>
+            <option value="Debit Card">Debit Card</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="UPI">UPI</option>
+            </select>
+<label for="first"><H3>Credit Card Number(if applicable):</H3></label>
+<input type="text"placeholder="Credit Card Number(if applicable):"id="PASSSWORD:" required maxlength="8">
+<label for="first"><H3>Date of Birth</H3></label>
+<input type="date"min="YYYY-MM-DD" and max="YYYY-MM-DD">                      
+<label for="first"><H3>CVV(3-digit code):</H3></label>
+<input type="text"placeholder=""id="PASSSWORD:" required maxlength="8">
+</fieldset>
+<fieldset>
+        <legend>Payment Information</legend>
+        <input type="checkbox" id="I agree to the Terms and Conditions">
+<label for="I agree to the Terms and Conditions"> I agree to the Terms and Conditions</label>
+</fieldset>
+<button>Complete Registration</button>
